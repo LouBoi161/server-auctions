@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CC",
+    "MM",
+    "PP"
+  ],
+  "key": {
+    "C": "minecraft:red_carpet",
+    "M": "minecraft:iron_ingot",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "shopmod:iron_auction_table",
+    "count": 1
+  }
+}

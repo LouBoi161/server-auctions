@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "shopmod:block/diamond_auction_table"
+  }
+}

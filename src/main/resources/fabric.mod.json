@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "shopmod",
+	"version": "${version}",
+	"name": "Shop Mod",
+	"description": "Server-side shop and auction mod",
+	"authors": [
+		"Antigravity"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.shopmod.ShopMod"
+		],
+		"client": [
+			"com.shopmod.client.ShopModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

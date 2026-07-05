@@ -1,0 +1,14 @@
+{
+  "block.shopmod.wooden_auction_table": "Holz-Auktions-Tisch",
+  "item.shopmod.wooden_auction_table": "Holz-Auktions-Tisch",
+  "block.shopmod.iron_auction_table": "Eisen-Auktions-Tisch",
+  "item.shopmod.iron_auction_table": "Eisen-Auktions-Tisch",
+  "block.shopmod.golden_auction_table": "Gold-Auktions-Tisch",
+  "item.shopmod.golden_auction_table": "Gold-Auktions-Tisch",
+  "block.shopmod.diamond_auction_table": "Diamant-Auktions-Tisch",
+  "item.shopmod.diamond_auction_table": "Diamant-Auktions-Tisch",
+  "block.shopmod.obsidian_auction_table": "Obsidian-Auktions-Tisch",
+  "item.shopmod.obsidian_auction_table": "Obsidian-Auktions-Tisch",
+  "block.shopmod.netherite_auction_table": "Netherite-Auktions-Tisch",
+  "item.shopmod.netherite_auction_table": "Netherite-Auktions-Tisch"
+}

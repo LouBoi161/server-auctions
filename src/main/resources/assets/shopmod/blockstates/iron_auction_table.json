@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "shopmod:block/iron_auction_table" }
+  }
+}

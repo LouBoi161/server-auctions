@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "shopmod:block/iron_auction_table"
+  }
+}
